@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240" role="img" aria-label="Zelta medaļa ar sarkanu lenti">
+  <rect width="200" height="240" fill="#f5f1e8"/>
+  <polygon points="60,10 95,10 115,110 85,120" fill="#c62f2f"/>
+  <polygon points="140,10 105,10 85,110 115,120" fill="#9e2121"/>
+  <circle cx="100" cy="160" r="58" fill="#d9a514"/>
+  <circle cx="100" cy="160" r="46" fill="#f2c94c"/>
+  <circle cx="100" cy="160" r="46" fill="none" stroke="#b8860b" stroke-width="3"/>
+  <text x="100" y="176" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#8a6100" text-anchor="middle">1</text>
+</svg>
