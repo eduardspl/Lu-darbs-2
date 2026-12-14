@@ -6,5 +6,6 @@
 | `LD_1-2_CSS` | HTML lapas ar CSS stiliem |
 | `LD_2_PHP` | PHP pamati: Tatami Kauss vietne + `php-pamati.php` (+ `info.php` vides pārbaudei) |
 | `LD_3_PHP` | Dinamiska vietne ar GET metodi: `index.php?page=...` + mape `saturs/`, izvēlne no failiem |
+| `LD_4_PHP` | Lietotāju funkcijas (`funkcijas.php`), `config.php` un divas veidnes `template/t1.php`, `t2.php` |
 
 PHP darbu palaiž ar XAMPP: kopē `LD_2_PHP` saturu uz `C:\xampp\htdocs\...` un atver `http://localhost/...`.
