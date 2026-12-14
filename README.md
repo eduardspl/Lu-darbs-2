@@ -7,5 +7,7 @@
 | `LD_2_PHP` | PHP pamati: Tatami Kauss vietne + `php-pamati.php` (+ `info.php` vides pārbaudei) |
 | `LD_3_PHP` | Dinamiska vietne ar GET metodi: `index.php?page=...` + mape `saturs/`, izvēlne no failiem |
 | `LD_4_PHP` | Lietotāju funkcijas (`funkcijas.php`), `config.php` un divas veidnes `template/t1.php`, `t2.php` |
+| `LD_6_PHP` | Navigācija un saturs no MySQL datubāzes (PDO), `sql/database.sql` + `sql/vaicajumi.sql` |
 
-PHP darbus (`LD_2_PHP`, `LD_3_PHP`, `LD_4_PHP`) palaiž ar XAMPP: mapi kopē uz `C:\xampp\htdocs\` un atver `http://localhost/MAPES_NOSAUKUMS/`.
+PHP darbus (`LD_2_PHP` … `LD_6_PHP`) palaiž ar XAMPP: mapi kopē uz `C:\xampp\htdocs\` un atver `http://localhost/MAPES_NOSAUKUMS/`.
+LD 6 vajag arī datubāzi: phpMyAdmin importēt `LD_6_PHP/sql/database.sql`.
