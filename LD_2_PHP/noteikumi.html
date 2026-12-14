@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Džudo un Brazīlijas džiu-džitsu sacensību noteikumi īsumā: punkti, cīņas laiks un svara kategorijas.">
+    <title>Noteikumi | Tatami Kauss</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Galvene: vienāda visās lapās -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <img src="img/logo.svg" alt="Tatami Kauss logotips" width="56" height="56">
+                <span class="brand-text">
+                    <span class="brand-name">Tatami Kauss</span>
+                    <span class="brand-tagline">Džudo un džiu-džitsu turnīri Latvijā</span>
+                </span>
+            </a>
+            <nav class="main-nav" aria-label="Galvenā navigācija">
+                <ul>
+                    <li><a href="index.html">Sākums</a></li>
+                    <li><a href="turniri.html">Turnīri</a></li>
+                    <li><a href="noteikumi.html" class="active" aria-current="page">Noteikumi</a></li>
+                    <li><a href="sagatavosanas.html">Sagatavošanās</a></li>
+                    <li><a href="par-mums.html">Par mums</a></li>
+                    <li><a href="php-pamati.php">PHP pamati</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content">
+        <h1>Sacensību noteikumi īsumā</h1>
+        <p class="lead">Šis ir vienkāršots pārskats iesācējiem. Oficiālie noteikumi ir Starptautiskās džudo federācijas (<a href="https://www.ijf.org">IJF</a>) un Starptautiskās Brazīlijas džiu-džitsu federācijas (<a href="https://ibjjf.com">IBJJF</a>) mājaslapās.</p>
+
+        <p class="page-toc">Šajā lapā: <a href="#dzudo">Džudo</a> · <a href="#svars">Svara kategorijas</a> · <a href="#bjj">Džiu-džitsu</a> · <a href="#jostas">Jostas un cīņas laiks</a></p>
+
+        <section id="dzudo">
+            <h2>Džudo</h2>
+            <p>Džudo cīņa pieaugušajiem ilgst <strong>4 minūtes</strong>. Ja laiks beidzas ar neizšķirtu rezultātu, sākas <em>golden score</em> papildlaiks bez laika ierobežojuma: uzvar tas, kurš pirmais iegūst punktu vai kura pretinieks saņem sodu.</p>
+            <h3>Kā tiek iegūti punkti</h3>
+            <ul>
+                <li><strong>Ippon:</strong> tīrs, spēcīgs metiens uz muguras, 20 sekunžu turēšana vai pretinieka padošanās. Cīņa uzreiz beidzas.</li>
+                <li><strong>Waza-ari:</strong> metiens, kam pietrūkst kāda ippon elementa, vai turēšana 10 līdz 19 sekundes. Divi waza-ari ir ippon.</li>
+                <li><strong>Shido:</strong> neliels sods, piemēram, par pasīvu cīņu. Trešais shido nozīmē zaudējumu (<em>hansoku-make</em>).</li>
+            </ul>
+        </section>
+
+        <section id="svars">
+            <h2>Džudo svara kategorijas pieaugušajiem</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption>Olimpiskās svara kategorijas (kg)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Vīrieši</th>
+                            <th scope="col">Sievietes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>līdz 60</td><td>līdz 48</td></tr>
+                        <tr><td>līdz 66</td><td>līdz 52</td></tr>
+                        <tr><td>līdz 73</td><td>līdz 57</td></tr>
+                        <tr><td>līdz 81</td><td>līdz 63</td></tr>
+                        <tr><td>līdz 90</td><td>līdz 70</td></tr>
+                        <tr><td>līdz 100</td><td>līdz 78</td></tr>
+                        <tr><td>virs 100</td><td>virs 78</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="bjj">
+            <h2>Brazīlijas džiu-džitsu (BJJ)</h2>
+            <p>BJJ cīņā uzvar tas, kurš panāk pretinieka padošanos ar sviru vai žņaugšanu. Ja padošanās nav, uzvarētāju nosaka pēc punktiem, tad pēc priekšrocībām (<em>advantages</em>) un visbeidzot ar tiesnešu lēmumu.</p>
+            <h3>Punkti par pozīcijām</h3>
+            <ul>
+                <li><strong>2 punkti:</strong> nogāšana (<em>takedown</em>), apgāšana no aizsardzības (<em>sweep</em>), ceļš uz vēdera (<em>knee on belly</em>).</li>
+                <li><strong>3 punkti:</strong> aizsardzības apiešana (<em>guard pass</em>).</li>
+                <li><strong>4 punkti:</strong> sēdēšana virsū (<em>mount</em>) vai kontrole no muguras (<em>back control</em>).</li>
+            </ul>
+            <p>Lai saņemtu punktus, pozīcija jānoturi vismaz 3 sekundes.</p>
+        </section>
+
+        <section id="jostas" class="two-col">
+            <div>
+                <h2>Jostas un cīņas laiks BJJ</h2>
+                <p>Pieaugušie BJJ sportisti cīnās savas jostas līmenī. Jo augstāka josta, jo garāka cīņa:</p>
+                <ol>
+                    <li>Baltā josta: 5 minūtes</li>
+                    <li>Zilā josta: 6 minūtes</li>
+                    <li>Violetā josta: 7 minūtes</li>
+                    <li>Brūnā josta: 8 minūtes</li>
+                    <li>Melnā josta: 10 minūtes</li>
+                </ol>
+            </div>
+            <figure class="figure figure-small">
+                <img src="img/jostas.svg" alt="Piecas BJJ jostas: balta, zila, violeta, brūna un melna" width="240" height="220">
+                <figcaption>BJJ pieaugušo jostu secība.</figcaption>
+            </figure>
+        </section>
+
+        <p><a href="turniri.html">← Atpakaļ uz turnīru kalendāru</a></p>
+    </main>
+
+    <!-- Kājene: studenta dati, vienāda visās lapās -->
+    <footer class="site-footer">
+        <p class="student">Eduards Plostnieks · Studenta apliecības nr.: ep24054</p>
+        <p>Satura pārvaldes sistēmas, laboratorijas darbs · Tatami Kauss ir izdomāts mācību projekts.</p>
+        <p><a href="index.html">Sākums</a> · <a href="turniri.html">Turnīri</a> · <a href="noteikumi.html">Noteikumi</a> · <a href="sagatavosanas.html">Sagatavošanās</a> · <a href="par-mums.html">Par mums</a> · <a href="php-pamati.php">PHP pamati</a></p>
+    </footer>
+</body>
+</html>

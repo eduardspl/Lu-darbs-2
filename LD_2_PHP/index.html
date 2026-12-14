@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Džudo un džiu-džitsu turnīru kalendārs, noteikumi un padomi sacensību dalībniekiem Latvijā.">
+    <title>Sākums | Tatami Kauss</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Galvene: vienāda visās lapās -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <img src="img/logo.svg" alt="Tatami Kauss logotips" width="56" height="56">
+                <span class="brand-text">
+                    <span class="brand-name">Tatami Kauss</span>
+                    <span class="brand-tagline">Džudo un džiu-džitsu turnīri Latvijā</span>
+                </span>
+            </a>
+            <nav class="main-nav" aria-label="Galvenā navigācija">
+                <ul>
+                    <li><a href="index.html" class="active" aria-current="page">Sākums</a></li>
+                    <li><a href="turniri.html">Turnīri</a></li>
+                    <li><a href="noteikumi.html">Noteikumi</a></li>
+                    <li><a href="sagatavosanas.html">Sagatavošanās</a></li>
+                    <li><a href="par-mums.html">Par mums</a></li>
+                    <li><a href="php-pamati.php">PHP pamati</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content">
+        <section class="hero">
+            <h1>Džudo un džiu-džitsu turnīri vienuviet</h1>
+            <p class="lead">Tatami Kauss apkopo informāciju par džudo un Brazīlijas džiu-džitsu (BJJ) sacensībām Latvijā: kur un kad notiek turnīri, kādi ir galvenie noteikumi un kā sagatavoties savai pirmajai cīņai uz tatami.</p>
+            <p><a href="turniri.html" class="button">Skatīt turnīru kalendāru</a></p>
+        </section>
+
+        <figure class="figure">
+            <img src="img/tatami.svg" alt="Divi cīkstoņi uz sacensību tatami ar tiesnesi centrā" width="640" height="320">
+            <figcaption>Sacensību laukums: cīņa notiek iekšējā laukumā, apkārt ir drošības zona.</figcaption>
+        </figure>
+
+        <section>
+            <h2>Ko atradīsi šajā vietnē</h2>
+            <ul class="card-list">
+                <li><a href="turniri.html"><strong>Turnīru kalendārs</strong></a> — gaidāmās sacensības ar datumiem, pilsētām, vecuma grupām un pieteikšanās termiņiem.</li>
+                <li><a href="noteikumi.html"><strong>Noteikumi</strong></a> — kā tiek piešķirti punkti džudo un BJJ, cik ilgi ilgst cīņa un kādas ir svara kategorijas.</li>
+                <li><a href="sagatavosanas.html"><strong>Sagatavošanās</strong></a> — praktisks kontrolsaraksts pirms turnīra: svēršanās, forma, ēšana un ko ņemt līdzi.</li>
+                <li><a href="par-mums.html"><strong>Par mums</strong></a> — kas veido šo vietni un kā ar mums sazināties.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Tuvākie turnīri</h2>
+            <ol class="upcoming">
+                <li><strong>24. janvāris</strong> — Rīgas Ziemas kauss džudo (Rīga)</li>
+                <li><strong>7. februāris</strong> — Kurzemes BJJ Open (Liepāja)</li>
+                <li><strong>28. februāris</strong> — Jaunatnes džudo turnīrs “Pirmais solis” (Jelgava)</li>
+            </ol>
+            <p>Pilns saraksts un pieteikšanās termiņi ir <a href="turniri.html">turnīru kalendārā</a>.</p>
+        </section>
+
+        <section>
+            <h2>Džudo un džiu-džitsu: kāda ir atšķirība?</h2>
+            <p>Abas cīņas mākslas sakņojas Japānas džiu-džitsu tradīcijā, taču sacensībās tās vērtē dažādi. <strong>Džudo</strong> galvenais mērķis ir tīrs metiens, kas pretinieku nogāž uz muguras, tāpēc cīņa lielākoties notiek stāvus. <strong>Brazīlijas džiu-džitsu</strong> uzsvars ir uz cīņu parterā: kontrolējošām pozīcijām, sviru paņēmieniem un žņaugšanu, ar kuriem pretinieku piespiež padoties.</p>
+            <p>Daudzi sportisti trenējas abos stilos, jo džudo metieni noder BJJ cīņas sākumā, bet BJJ parterā apgūtais palīdz džudo zemes cīņā. Vairāk par vērtēšanu lasi sadaļā <a href="noteikumi.html">Noteikumi</a>.</p>
+        </section>
+    </main>
+
+    <!-- Kājene: studenta dati, vienāda visās lapās -->
+    <footer class="site-footer">
+        <p class="student">Eduards Plostnieks · Studenta apliecības nr.: ep24054</p>
+        <p>Satura pārvaldes sistēmas, laboratorijas darbs · Tatami Kauss ir izdomāts mācību projekts.</p>
+        <p><a href="index.html">Sākums</a> · <a href="turniri.html">Turnīri</a> · <a href="noteikumi.html">Noteikumi</a> · <a href="sagatavosanas.html">Sagatavošanās</a> · <a href="par-mums.html">Par mums</a> · <a href="php-pamati.php">PHP pamati</a></p>
+    </footer>
+</body>
+</html>
