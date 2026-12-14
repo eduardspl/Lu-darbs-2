@@ -8,4 +8,4 @@
 | `LD_3_PHP` | Dinamiska vietne ar GET metodi: `index.php?page=...` + mape `saturs/`, izvēlne no failiem |
 | `LD_4_PHP` | Lietotāju funkcijas (`funkcijas.php`), `config.php` un divas veidnes `template/t1.php`, `t2.php` |
 
-PHP darbu palaiž ar XAMPP: kopē `LD_2_PHP` saturu uz `C:\xampp\htdocs\...` un atver `http://localhost/...`.
+PHP darbus (`LD_2_PHP`, `LD_3_PHP`, `LD_4_PHP`) palaiž ar XAMPP: mapi kopē uz `C:\xampp\htdocs\` un atver `http://localhost/MAPES_NOSAUKUMS/`.
